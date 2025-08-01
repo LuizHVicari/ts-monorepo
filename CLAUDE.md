@@ -75,3 +75,15 @@ This places components in `packages/ui/src/components/` and they're imported as 
 ## Node.js Requirements
 - Node.js >= 20 required
 - PNPM 10.4.1+ as package manager
+
+## Development Guidelines
+
+### TypeScript Standards
+- **Explicit Return Types**: All functions and methods must declare explicit return types
+- **Type Declaration**: Create dedicated type declarations instead of inline `ReturnType<T>` patterns
+- **Parameter Types**: Use `ReturnType<T>` utility type for parameters when referencing function return types
+
+### Code Quality
+- **Automated Linting**: Run `pnpm lint -- --fix` to resolve auto-fixable issues
+- **Manual Review**: Non-critical linting violations can be addressed during code review cycles
+- **Build Validation**: Ensure `pnpm build` passes before committing changes
